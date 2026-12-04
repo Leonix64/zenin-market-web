@@ -31,6 +31,14 @@ module.exports = defineConfig([
                     style: "kebab-case",
                 },
             ],
+            "@typescript-eslint/naming-convention": [
+                "error",
+                { selector: "variable", format: ["camelCase", "UPPER_CASE"] },
+                { selector: "function", format: ["camelCase"] },
+                { selector: "parameter", format: ["camelCase"], leadingUnderscore: "allow" },
+                { selector: "typeLike", format: ["PascalCase"] },
+            ],
+            "id-length": ["error", { min: 2, exceptions: ["i"], properties: "never" }],
         },
     },
     {
