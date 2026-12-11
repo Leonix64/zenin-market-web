@@ -1,0 +1,18 @@
+@use "tokens";
+
+// Centers the content of a box on both axes.
+@mixin center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+// Base look for a scale touch button: big text, rounded corners, white text.
+@mixin touch-button($background) {
+    @include center;
+    background: $background;
+    color: tokens.$color-text-on-dark;
+    font-family: tokens.$font-scale;
+    border: none;
+    border-radius: tokens.$radius-md;
+}
